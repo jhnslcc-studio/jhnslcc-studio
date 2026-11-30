@@ -35,15 +35,17 @@ I handle conversion, pack build, plugin configs and testing. **Faentum** builds 
 
 | Project | What it is | Tech |
 |---------|------------|------|
-| [**Katana Pack**](https://jhnslcc-studio.github.io/katana/) — **NEW · Cross-edition · Featured** | Six-item neon katana pack — Java resource pack + Bedrock .mcaddon + Nexo config from one set. 18+11 checks, 26.3/26.4-pre-2 verified. Models & textures by Faentum · Conversion/pack build by DEV_JHNSLCC | Blockbench, custom_model_data 7001–7006, format [97,0]–[104,0], Bedrock geometry/attachable |
-| [**Breeze Bedrock**](https://jhnslcc-studio.github.io/) | Free-for-all PvP arena server for Bedrock, refreshed with Arena Master guardian cover | Endstone, Python |
-| [**CNMB ARENA**](https://github.com/jhnslcc-studio/CNMB-ARENA-SERVER) | Tag team match system with custom behavior + resource pack | Behavior Pack, Resource Pack, JavaScript |
-| [**Valkyren Survival**](https://jhnslcc-studio.github.io/valkyren/) | Crossplay survival — Paper 26.2 + Geyser/Floodgate + 75 plugins, brought to Bedrock parity | Paper, Geyser, Multiverse |
+| [**Breeze Bedrock**](https://jhnslcc-studio.github.io/) — **Featured** | Free-for-all PvP arena plugin for Bedrock servers — refreshed with Arena Master guardian (1280×660) | Endstone, Python |
+| [**Katana Pack**](https://jhnslcc-studio.github.io/katana/) — **NEW · Cross-edition · Featured** | Six-item neon katana pack — Java resource pack + Bedrock .mcaddon + Nexo config from one Blockbench set. 18+11 checks, 26.3/26.4-pre-2 verified. Models & textures by Faentum · Conversion & pack build by DEV_JHNSLCC | Blockbench, custom_model_data 7001–7006, format [97,0]–[104,0], Bedrock geometry/attachable |
 
 <p align="center">
-  <a href="https://jhnslcc-studio.github.io/katana/"><img src="https://jhnslcc-studio.github.io/img/katana-pack.jpg" width="100%" alt="Katana Pack — six neon katanas"/></a>
-  <sub>Katana Pack — six blades: Solaris Edge, Surge Blade, Venom Sting, Arc Fang, Cyber Trace, Blaze Cutter. Click for details.</sub>
+  <img src="https://jhnslcc-studio.github.io/img/breeze-bedrock.jpg" width="49%" alt="Breeze Bedrock lobby with Arena Master guardian"/>
+  <img src="https://jhnslcc-studio.github.io/img/katana-pack.jpg" width="49%" alt="Katana Pack — six neon katanas"/>
 </p>
+
+<p align="center"><sub>Breeze Bedrock (left) and Katana Pack (right) — my two featured builds</sub></p>
+
+> Also: [CNMB ARENA](https://github.com/jhnslcc-studio/CNMB-ARENA-SERVER) (tag team match system) · [Valkyren Survival](https://jhnslcc-studio.github.io/valkyren/) (crossplay survival, Paper+Geyser)
 
 ---
 
@@ -59,7 +61,7 @@ I handle conversion, pack build, plugin configs and testing. **Faentum** builds 
 | 🧩 **Plugin Configs** | Nexo / ItemsAdder / Oraxen item definitions + pack layout — configuration, not plugin authoring |
 | 🔗 **Integrations** | Connecting your server to APIs, webhooks, and other systems |
 
-> **Positioning:** Bedrock add-ons end to end. Java resource packs and plugin configs. Same models, both editions from one asset set. Validated means automated checks + real engine load where stated; tested means seen in a real client.
+> **Positioning:** Bedrock add-ons end to end. Java resource packs and plugin configs. Same models, both editions from one asset set. Validated = automated checks + real engine load where stated; tested = seen in a real client.
 
 ---
 
